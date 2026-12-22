@@ -248,7 +248,7 @@
 		"puppeteer-chromium-resolver": "^23.0.0",
 		"puppeteer-core": "^23.11.1",
 		"rxjs": "^7.8.1",
-		"sanitize-html": "^2.14.0",
+		"sanitize-html": "^2.18.2",
 		"serialize-error": "^11.0.3",
 		"string-similarity-js": "^2.1.4",
 		"strip-ansi": "^7.1.0",
